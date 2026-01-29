@@ -1,0 +1,4 @@
+.venv/
+t5_finetuned/*.safetensors
+t5_finetuned/*.model
+
